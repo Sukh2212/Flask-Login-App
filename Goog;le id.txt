@@ -1,0 +1,7 @@
+Client id
+770000039073-59k0rre53ccp4ptnjb458ukm73e5hd6k.apps.googleusercontent.com
+
+
+client secret
+
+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
